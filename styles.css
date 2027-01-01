@@ -200,7 +200,7 @@ a.icon-link:focus-visible {
   border-top: 1px dashed var(--line);
 }
 .section--page { margin-top: 0; padding-top: 0; border-top: 0; }
-.h-index { color: var(--accent); margin-right: 0.55rem; font-size: 0.78rem; }
+.h-index { color: var(--accent); margin-right: 0.55rem; font-size: 0.78rem; font-weight: 400; }
 
 .tools { margin-top: 1.6rem; font-size: 0.74rem; }
 .tools::before {
