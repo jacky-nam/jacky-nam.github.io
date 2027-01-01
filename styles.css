@@ -1,4 +1,23 @@
-/* Jacky Nam portfolio. Theme: tesser.sh dark palette; Geist / Inter / JetBrains Mono. */
+/* Jacky Nam portfolio. Theme: tesser.sh dark palette; Safiro Medium / Argesta Display / JetBrains Mono. */
+
+/* atipo webfont kits (Safiro Medium, Argesta Display Regular), self-hosted: one weight each.
+   Licence: embed in one website, woff/woff2 only; the desktop files are not part of this repo. */
+@font-face {
+  font-family: "Safiro";
+  src: url("fonts/safiro-medium-webfont.woff2") format("woff2"),
+       url("fonts/safiro-medium-webfont.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Argesta Display";
+  src: url("fonts/argestadisplay-regular-webfont.woff2") format("woff2"),
+       url("fonts/argestadisplay-regular-webfont.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
 
 :root {
   --bg:      #000000;
@@ -15,8 +34,8 @@
   --yellow: #ffcf33;
   --red:    #ff4d6d;
 
-  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-display: "Geist", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Argesta Display", Georgia, "Times New Roman", serif;
+  --font-display: "Safiro", "Helvetica Neue", Helvetica, Arial, system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
 
   --maxw: 880px;
@@ -24,11 +43,11 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; scroll-padding-top: 2rem; -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; scroll-padding-top: 2rem; -webkit-text-size-adjust: 100%; font-synthesis: none; } /* Safiro 500 and Argesta 400 are the only faces: never fake bold or italic */
 
 body {
-  font-family: var(--font-sans);
-  font-weight: 300;
+  font-family: var(--font-body);
+  font-weight: 400;
   font-size: 1.02rem;
   background: var(--bg);
   color: var(--body);
@@ -45,13 +64,13 @@ body {
 ::selection { background: var(--accent); color: var(--bg); }
 img, svg, canvas { display: block; max-width: 100%; }
 
-h1, h2, h3 { font-family: var(--font-display); color: var(--text); line-height: 1.25; letter-spacing: -0.02em; }
-h1 { font-size: 1.7rem; font-weight: 400; letter-spacing: -0.05em; }
-h2 { font-size: 1.15rem; font-weight: 400; margin-bottom: 1rem; }
-h3 { font-size: 1rem;  font-weight: 400; }
+h1, h2, h3, h4, h5, h6 { font-family: var(--font-display); font-weight: 500; color: var(--text); line-height: 1.25; letter-spacing: -0.015em; }
+h1 { font-size: 1.7rem; letter-spacing: -0.03em; }
+h2 { font-size: 1.15rem; margin-bottom: 1rem; }
+h3 { font-size: 1rem; }
 
 p + p { margin-top: 1rem; }
-strong { color: var(--text); font-weight: 600; }
+strong { color: var(--text); font-weight: inherit; }
 em { color: var(--orange); font-style: normal; }
 
 a {
@@ -89,8 +108,8 @@ a:hover { color: var(--orange); text-decoration-color: var(--orange); }
 .cat a.icon-link svg { width: 11px; height: 11px; }
 .nav__name {
   font-family: var(--font-display);
-  letter-spacing: -0.05em;
-  font-weight: 400;
+  letter-spacing: -0.035em;
+  font-weight: 500;
   font-size: 2.5rem;
   color: var(--text);
   text-decoration: none;
@@ -196,9 +215,9 @@ a.icon-link:focus-visible {
 .reveal.is-visible { opacity: 1; transform: none; }
 
 .btn {
-  font-family: var(--font-sans);
+  font-family: var(--font-display);
   font-size: 0.92rem;
-  font-weight: 600;
+  font-weight: 500;
   border: 1px solid transparent;
   border-radius: 8px;
   padding: 0.7rem 1.2rem;
@@ -281,6 +300,7 @@ a.icon-link:focus-visible {
 }
 .repo-card__name {
   font-family: var(--font-mono);
+  font-weight: 400; /* mono project names keep their previous weight */
   font-size: 0.88rem;
   color: var(--accent);
   word-break: break-word;
@@ -370,7 +390,7 @@ main > .section.block:last-child { border-bottom: 1px solid var(--line); }
 @media (max-width: 600px) { .block { grid-template-columns: 1fr; gap: 0.3rem; } }
 
 .tl { list-style: none; }
-.tl li b { display: block; line-height: 1.4; font-family: var(--font-display); font-weight: 400; font-size: 1.05rem; letter-spacing: -0.02em; color: var(--text); }
+.tl li b { display: block; line-height: 1.4; font-family: var(--font-display); font-weight: 500; font-size: 1.05rem; letter-spacing: -0.01em; color: var(--text); }
 .tl li span { display: block; }
 .tl li b .tl__subject { display: inline; font-size: 1.3em; }
 .tl li.now b { color: var(--accent); }
