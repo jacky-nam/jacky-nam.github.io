@@ -66,7 +66,7 @@ img, svg, canvas { display: block; max-width: 100%; }
 
 h1, h2, h3, h4, h5, h6 { font-family: var(--font-display); font-weight: 500; color: var(--text); line-height: 1.25; letter-spacing: -0.015em; }
 h1 { font-size: 1.7rem; letter-spacing: -0.03em; }
-h2 { font-size: 1.15rem; margin-bottom: 1rem; }
+h2 { font-size: 1.7rem; margin-bottom: 1.2rem; }
 h3 { font-size: 1rem; }
 
 p + p { margin-top: 1rem; }
@@ -361,6 +361,7 @@ a.icon-link:focus-visible {
   .page { padding-top: 3.5rem; }
   .nav__name { font-size: 2.3rem; }
   .intro h1 { font-size: 1.9rem; }
+  h2 { font-size: 1.45rem; }
   .cat { width: 6rem; }
   .deck__actions { align-items: stretch; flex-direction: column; gap: 0.9rem; }
   .btn--link { text-align: center; }
